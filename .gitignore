@@ -1,0 +1,8 @@
+.claude/settings.local.json
+__pycache__/
+
+# Editor workspaces
+*.code-workspace
+
+# Planning notes, which are not public
+/.planning/

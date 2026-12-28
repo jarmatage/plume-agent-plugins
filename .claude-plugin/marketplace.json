@@ -1,0 +1,12 @@
+{
+  "name": "plume-agent-plugins",
+  "description": "Plugins that give coding agents plume, the Tcl linter, formatter and language server",
+  "owner": { "name": "jarmatage" },
+  "plugins": [
+    {
+      "name": "plume",
+      "source": "./plugins/plume",
+      "description": "plume's findings and formatting on the Tcl that Claude edits, a check for new errors before it finishes, and Tcl code navigation"
+    }
+  ]
+}
